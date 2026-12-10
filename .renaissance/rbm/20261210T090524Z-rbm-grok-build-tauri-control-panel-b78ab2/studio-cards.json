@@ -1,0 +1,223 @@
+{
+  "runId": "20261210T090524Z-rbm-grok-build-tauri-control-panel-b78ab2",
+  "stage": "rbm",
+  "repo": "jedisherpa/grok-build-tauri-control-panel",
+  "skillVersion": "1.1.0",
+  "title": "A desk with two names on the door",
+  "subtitle": "Bomb Code on the bundle, See Cubed on the window, and a plan-mode rule the config does not keep.",
+  "aimQuote": "A person uses this desktop app to point native coding agents at a local git project, watch the work, and approve plans and results before accepting them.",
+  "recommendation": "Choose one product name and one interactive approval default, then run the Rust and frontend tests already in this commit.",
+  "strongestObjection": "The notes say plan mode starts on, but GrokConfig defaults it off and a unit test locks that, and this run never launched the app.",
+  "generatedAt": "2026-12-10T09:13:06Z",
+  "cards": [
+    {
+      "id": "rbm-card-1",
+      "section": "overview",
+      "color": "green",
+      "badge": "AIM",
+      "title": "A local desk for accepted agent work",
+      "summary": "The README describes a Tauri control panel for Grok Build that does not ship the grok binary. The purpose test is whether a change helps a person start, see, and consciously accept work on a project they chose.",
+      "bullets": [
+        "README names ACP sessions, worktrees, permissions, MCP, memory, scheduler, and crash recovery.",
+        "Workspace version in Cargo.toml is 0.1.13 under the MIT license."
+      ],
+      "evidence": [
+        "README.md",
+        "Cargo.toml",
+        "AGENTS.md",
+        ".renaissance/rbm/20261210T090524Z-rbm-grok-build-tauri-control-panel-b78ab2/roman-bridge-runs/20261210T091053895788Z-grok-build-tauri-control-panel-8245e631/12-aim.md"
+      ]
+    },
+    {
+      "id": "rbm-card-2",
+      "section": "findings",
+      "color": "green",
+      "badge": "THERE",
+      "title": "The desk is already in the tree",
+      "summary": "Inventory included 281 regular files with no read errors. Rust and JavaScript are the large code families. The window lists Session, Builds, History, Memory, and a play surface.",
+      "bullets": [
+        "Coverage is complete with declared exclusions. Fingerprint is not a git SHA.",
+        "Builds copy says preview starts nobody and each plan waits for approval.",
+        "Play script offers spin, stretch, drop, paint, and hum, and says the loop has no consequences."
+      ],
+      "evidence": [
+        "frontend/index.html",
+        "frontend/studio-play.js",
+        "crates/grok_workflows/src/lib.rs"
+      ]
+    },
+    {
+      "id": "rbm-card-3",
+      "section": "findings",
+      "color": "red",
+      "badge": "NAMES",
+      "title": "Bomb Code and See Cubed share one app",
+      "summary": "The bundle product name, installer, and README say Bomb Code. The window title and sidebar say See Cubed. A local-interface note still says Bomb Code 0.1.2.",
+      "bullets": [
+        "tauri.conf.json sets productName to Bomb Code and the window title to See Cubed.",
+        "scripts/install.sh installs /Applications/Bomb Code.app.",
+        "LOCAL_PRIMARY_INTERFACE.md opens with Bomb Code 0.1.2 while Cargo.toml says 0.1.13."
+      ],
+      "evidence": [
+        "src-tauri/tauri.conf.json",
+        "frontend/index.html",
+        "LOCAL_PRIMARY_INTERFACE.md",
+        "scripts/install.sh"
+      ]
+    },
+    {
+      "id": "rbm-card-4",
+      "section": "risks",
+      "color": "red",
+      "badge": "DEFAULT",
+      "title": "Plan-on in the notes, plan-off in the config",
+      "summary": "AGENTS.md says plan mode is on by default. GrokConfig::default sets plan_mode_default to false, sets approval to ask, and a unit test asserts the false plan default. The plan button markup starts unpressed.",
+      "bullets": [
+        "The phase-0 implementation log claims plan_mode_default = true.",
+        "Scheduler jobs and non-implementer build roles set plan mode true on their own spawn path.",
+        "Resume code comments that the default is plan on, then uses unwrap_or(false)."
+      ],
+      "evidence": [
+        "AGENTS.md",
+        "crates/grok_config/src/lib.rs",
+        "frontend/index.html",
+        "src-tauri/src/commands.rs",
+        "IMPLEMENTATION_LOG.md"
+      ]
+    },
+    {
+      "id": "rbm-card-5",
+      "section": "risks",
+      "color": "red",
+      "badge": "UNPROVEN",
+      "title": "The diary does not mention this room",
+      "summary": "The implementation log has no See Cubed, studio-play, or sheet-surfaces text, while those files are on HEAD. Test-pass paragraphs in the log were not re-run. No .github workflow directory is in the tree.",
+      "bullets": [
+        "HEAD's Rust change in the See Cubed commit is one dry-run sentence in builds.rs.",
+        "Rust test attributes and frontend *.test.mjs files are present and were not executed.",
+        "The play-surface note tells one lane not to commit; the files are on main."
+      ],
+      "evidence": [
+        "IMPLEMENTATION_LOG.md",
+        "docs/plan/see_cubed_play_surface.md",
+        "src-tauri/src/builds.rs",
+        "frontend/sheet-surfaces.js"
+      ]
+    },
+    {
+      "id": "rbm-card-6",
+      "section": "choices",
+      "color": "amber",
+      "badge": "NAME",
+      "title": "A person still has to pick the door name",
+      "summary": "This reading does not rename the app. Bomb Code is the license, bundle, and installer. See Cubed is what the window says. Either can stay, but both should not be left unexplained.",
+      "bullets": [
+        "The October play paper says the play rules are for this product, not a second app.",
+        "Choosing a name is a human attestation, not an agent decision."
+      ],
+      "evidence": [
+        "LICENSE",
+        "docs/plan/see_cubed_play_surface.md",
+        "src-tauri/tauri.conf.json"
+      ]
+    },
+    {
+      "id": "rbm-card-7",
+      "section": "choices",
+      "color": "amber",
+      "badge": "STANCE",
+      "title": "Choose plan or ask before calling the default safe",
+      "summary": "Always-approve stays off in the config default, which matches the notes. The interactive plan default does not. A person has to say whether new sessions should start in plan or in ask.",
+      "bullets": [
+        "QUICKSTART tells the operator to leave plan mode on.",
+        "The settings screen derives ask when plan_mode_default is false and always-approve is false."
+      ],
+      "evidence": [
+        "QUICKSTART.md",
+        "crates/grok_config/src/lib.rs",
+        "frontend/app.js"
+      ]
+    },
+    {
+      "id": "rbm-card-8",
+      "section": "choices",
+      "color": "amber",
+      "badge": "ATTEST",
+      "title": "Open reviews are not a finished-work certificate",
+      "summary": "GitHub still lists open draft pull requests. Eight sampled heads are already inside HEAD. Others are not, even when the title resembles a commit on main. Diffs were not read.",
+      "bullets": [
+        "Nineteen open issues were reported on the repository object.",
+        "This agent does not attest that the app runs or that those reviews are redundant."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T090524Z-rbm-grok-build-tauri-control-panel-b78ab2/roman-bridge-runs/20261210T091053895788Z-grok-build-tauri-control-panel-8245e631/00b-preflight.md"
+      ]
+    },
+    {
+      "id": "rbm-card-9",
+      "section": "plan",
+      "color": "blue",
+      "badge": "DONE",
+      "title": "Finished is this room with one name and a fresh test",
+      "summary": "Completion stays on this desk: one name, one approval default written the same way in notes and code, preview still starting nobody, and play still unable to send or accept.",
+      "bullets": [
+        "The grok binary and private Wizard Joe data stay outside the repo, as the README already says.",
+        "The child sentence: helpers wait for you, and the spinning game is not the yes."
+      ],
+      "evidence": [
+        "README.md",
+        "frontend/index.html",
+        "frontend/studio-play.js"
+      ]
+    },
+    {
+      "id": "rbm-card-10",
+      "section": "plan",
+      "color": "blue",
+      "badge": "NEXT",
+      "title": "Reconcile, then run the tests that already exist",
+      "summary": "The next move is not a new architecture. Align the name and the interactive default, append the See Cubed work to the implementation log, and run cargo test and the frontend node tests on this commit.",
+      "bullets": [
+        "Do not treat the July production-ready sentence as a result from this reading.",
+        "Do not merge this research branch to main as if it were a product change."
+      ],
+      "evidence": [
+        "docs/plan/README.md",
+        "IMPLEMENTATION_LOG.md",
+        "Cargo.toml"
+      ]
+    },
+    {
+      "id": "rbm-card-11",
+      "section": "handoff",
+      "color": "violet",
+      "badge": "GATES",
+      "title": "Sanctum ran; the council and the app did not",
+      "summary": "G0 through G6 are written from files and a clean git bind. Full council, language experts, and three separate finished-picture letters are NOT_RUN. No cargo test, installer, or UI session ran.",
+      "bullets": [
+        "Inventory exit was 0: 281 files, 4 omissions, 0 errors.",
+        "Source bind is local git at baa890860d7f6b703757e62f9b58b33a7fe82648, same as origin/main, clean before these notes."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T090524Z-rbm-grok-build-tauri-control-panel-b78ab2/roman-bridge-runs/20261210T091053895788Z-grok-build-tauri-control-panel-8245e631/02-inventory.md",
+        ".renaissance/rbm/20261210T090524Z-rbm-grok-build-tauri-control-panel-b78ab2/roman-bridge-runs/20261210T091053895788Z-grok-build-tauri-control-panel-8245e631/01-source.md"
+      ]
+    },
+    {
+      "id": "rbm-card-12",
+      "section": "handoff",
+      "color": "violet",
+      "badge": "STOP",
+      "title": "Stop at the human gate",
+      "summary": "The ledger hash is a change detector, not a signature and not a human attestation. A draft pull request only carries these research notes. It does not approve the product.",
+      "bullets": [
+        "Smallest next human action: read the child story, then choose the name and the approval default.",
+        "Publication is the named feature branch only. Main is not the push target."
+      ],
+      "evidence": [
+        "AGENTS.md",
+        "QUICKSTART.md"
+      ]
+    }
+  ]
+}
