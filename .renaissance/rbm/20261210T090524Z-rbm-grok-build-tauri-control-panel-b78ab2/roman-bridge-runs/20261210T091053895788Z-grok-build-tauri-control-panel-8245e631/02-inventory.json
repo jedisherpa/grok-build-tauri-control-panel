@@ -1,0 +1,2765 @@
+{
+  "bytes_read": 19366817,
+  "coverage": "complete_with_declared_exclusions",
+  "entries_seen": 351,
+  "entrypoints": [
+    "Cargo.toml",
+    "README.md",
+    "crates/grok_acp/Cargo.toml",
+    "crates/grok_cdiss/Cargo.toml",
+    "crates/grok_cli_wrapper/Cargo.toml",
+    "crates/grok_config/Cargo.toml",
+    "crates/grok_control_core/Cargo.toml",
+    "crates/grok_diff/Cargo.toml",
+    "crates/grok_events/Cargo.toml",
+    "crates/grok_extensions/Cargo.toml",
+    "crates/grok_mcp/Cargo.toml",
+    "crates/grok_memory/Cargo.toml",
+    "crates/grok_permissions/Cargo.toml",
+    "crates/grok_persistence/Cargo.toml",
+    "crates/grok_scheduler/Cargo.toml",
+    "crates/grok_workflows/Cargo.toml",
+    "crates/grok_worktree/Cargo.toml",
+    "docs/plan/README.md",
+    "src-tauri/Cargo.toml"
+  ],
+  "errors": [],
+  "files": [
+    {
+      "binary": false,
+      "bytes": 207,
+      "family": null,
+      "language": null,
+      "lines": 26,
+      "path": ".gitignore",
+      "sha256": "a1b18a851d0a409c07b7e944fbaf6e0d5b82c9d6159e50e4405b8dd05f3df965"
+    },
+    {
+      "binary": false,
+      "bytes": 2539,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 63,
+      "path": "AGENTS.md",
+      "sha256": "da23753a5cfab035eb205ebbba399ed0b4367f2b1220844514ea4eaab82b0af0"
+    },
+    {
+      "binary": false,
+      "bytes": 1658,
+      "family": "config",
+      "language": "TOML",
+      "lines": 62,
+      "path": "Cargo.toml",
+      "sha256": "cbd5aea26dc0999f09c0d945e5c5ed1c1c8f7d83723cf9b1427a3d7c56ab5a8e"
+    },
+    {
+      "binary": false,
+      "bytes": 48597,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 477,
+      "path": "IMPLEMENTATION_LOG.md",
+      "sha256": "b2caf9f9954b2801eb49a1bf187d83ad5656d08c706d9938afb6791a6f44d736"
+    },
+    {
+      "binary": false,
+      "bytes": 1079,
+      "family": null,
+      "language": null,
+      "lines": 21,
+      "path": "LICENSE",
+      "sha256": "4840a090bd497a98fc610ed14a40d88bda5cd6e17ac7eaabead8bb9096a3bc44"
+    },
+    {
+      "binary": false,
+      "bytes": 3867,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 17,
+      "path": "LOCAL_PRIMARY_INTERFACE.md",
+      "sha256": "74cdd74c24d9c89e61e9e14a18ce2f94be0a77d71073be842a10497b91fb9381"
+    },
+    {
+      "binary": false,
+      "bytes": 2484,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 73,
+      "path": "QUICKSTART.md",
+      "sha256": "33743202306c64a5a0fc5c179f34e2f200945b487c31f2a6819c1ca0b888857d"
+    },
+    {
+      "binary": false,
+      "bytes": 6725,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 87,
+      "path": "README.PRISM-GT-INTEGRATION.md",
+      "sha256": "ea301dfc7318d82908588140de37dbe5ae4d6842c9e371f465917978eaacf8db"
+    },
+    {
+      "binary": false,
+      "bytes": 6592,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 147,
+      "path": "README.md",
+      "sha256": "26fddb485e442fb65f922b29bc35c88699516387cb42d900d070d101f0ce4333"
+    },
+    {
+      "binary": false,
+      "bytes": 737,
+      "family": "config",
+      "language": "TOML",
+      "lines": 26,
+      "path": "crates/grok_acp/Cargo.toml",
+      "sha256": "290f1c926707df0f03ea831767f94aab03ad378611bf6320f4bf79b2f353e661"
+    },
+    {
+      "binary": false,
+      "bytes": 157860,
+      "family": "code",
+      "language": "Rust",
+      "lines": 3834,
+      "path": "crates/grok_acp/src/client.rs",
+      "sha256": "b165a68d603d649db578a9c92436a6111c54b2cdf24b923b839ac82f4ecce5c2"
+    },
+    {
+      "binary": false,
+      "bytes": 910,
+      "family": "code",
+      "language": "Rust",
+      "lines": 31,
+      "path": "crates/grok_acp/src/error.rs",
+      "sha256": "27c807a2832793770c762d41a59a1d2aad2a6de4e7086cb62348a455dd1e2017"
+    },
+    {
+      "binary": false,
+      "bytes": 758,
+      "family": "code",
+      "language": "Rust",
+      "lines": 22,
+      "path": "crates/grok_acp/src/lib.rs",
+      "sha256": "508224dbaf5e4146af9481e77fc9f5f75d2c2efa55942869bb2d4f868bb2988c"
+    },
+    {
+      "binary": false,
+      "bytes": 8538,
+      "family": "code",
+      "language": "Rust",
+      "lines": 261,
+      "path": "crates/grok_acp/src/messages.rs",
+      "sha256": "3062546efb236e8ad29478306d2c721be8a88317bf9d2b98c6decc581434036b"
+    },
+    {
+      "binary": false,
+      "bytes": 1474,
+      "family": "code",
+      "language": "Rust",
+      "lines": 35,
+      "path": "crates/grok_acp/src/process.rs",
+      "sha256": "8e35c640711c43bc68041f866bf29d2c4b175a75d5f28bc4d6aa1cc1c8ce53b7"
+    },
+    {
+      "binary": false,
+      "bytes": 19853,
+      "family": "code",
+      "language": "Rust",
+      "lines": 595,
+      "path": "crates/grok_acp/src/terminals.rs",
+      "sha256": "ac22a1882a8b43feb6b594f38a4b861b3a34c2f28370e7b48812ee51ccd76d43"
+    },
+    {
+      "binary": false,
+      "bytes": 13798,
+      "family": "code",
+      "language": "Rust",
+      "lines": 326,
+      "path": "crates/grok_acp/src/transport.rs",
+      "sha256": "874f16714b2e932742c6c0916c5ed40de2535d4456732a0c15a2a59aca69ffdc"
+    },
+    {
+      "binary": false,
+      "bytes": 280,
+      "family": "config",
+      "language": "TOML",
+      "lines": 12,
+      "path": "crates/grok_cdiss/Cargo.toml",
+      "sha256": "8daee3628b6e49e8c63154ea6fe240f52fc1b3ca166284146ca469e5bd210b40"
+    },
+    {
+      "binary": false,
+      "bytes": 4945,
+      "family": "code",
+      "language": "Rust",
+      "lines": 71,
+      "path": "crates/grok_cdiss/examples/history_probe.rs",
+      "sha256": "54c0c1b5be8ec0f376549e274cc2a97eeda1c2c63e71737ba6b3789d6053cdcc"
+    },
+    {
+      "binary": false,
+      "bytes": 1130,
+      "family": "code",
+      "language": "Rust",
+      "lines": 32,
+      "path": "crates/grok_cdiss/examples/js_parity.rs",
+      "sha256": "d016b681540d685be9945d84b634d7c5a9b7c12726c5b29bc1aa1bf46d19aca9"
+    },
+    {
+      "binary": false,
+      "bytes": 1164,
+      "family": "code",
+      "language": "Rust",
+      "lines": 37,
+      "path": "crates/grok_cdiss/examples/metric_parity.rs",
+      "sha256": "4cec30c02831b58c06bd143c4b540df99b49445d915099c8781112e8f88259d3"
+    },
+    {
+      "binary": false,
+      "bytes": 12852,
+      "family": "code",
+      "language": "Rust",
+      "lines": 252,
+      "path": "crates/grok_cdiss/examples/recall_shape_probe.rs",
+      "sha256": "41b3aa2114e602dba4eceb81c770952a181217123f2dfc3746f08b1d11159c03"
+    },
+    {
+      "binary": false,
+      "bytes": 2229,
+      "family": "code",
+      "language": "Rust",
+      "lines": 30,
+      "path": "crates/grok_cdiss/examples/research_probe.rs",
+      "sha256": "8658b4bd4b8301c7a0ed1e0ff2f365d313a8414a8e62cbbc9b76bfbc36b15b9c"
+    },
+    {
+      "binary": false,
+      "bytes": 3551,
+      "family": "code",
+      "language": "Rust",
+      "lines": 100,
+      "path": "crates/grok_cdiss/examples/structured_recall_probe.rs",
+      "sha256": "f52aa02e232f39f1c9247555b955a49f68c160c889360ac6bc1c870769455772"
+    },
+    {
+      "binary": false,
+      "bytes": 36971,
+      "family": "code",
+      "language": "Rust",
+      "lines": 951,
+      "path": "crates/grok_cdiss/src/lib.rs",
+      "sha256": "190559ad2a46d4073eec31a3cc936d571a2e2b760c4d8e4f7a30a8c6d2d8f383"
+    },
+    {
+      "binary": false,
+      "bytes": 51913,
+      "family": "code",
+      "language": "Rust",
+      "lines": 1160,
+      "path": "crates/grok_cdiss/src/retrieval.rs",
+      "sha256": "26e7da71074c43ae931cc46970c98893d6ae98f248fb008fb1af76bab149273c"
+    },
+    {
+      "binary": false,
+      "bytes": 10906,
+      "family": "code",
+      "language": "Rust",
+      "lines": 230,
+      "path": "crates/grok_cdiss/src/word_shapes.rs",
+      "sha256": "c0fea2c6c195f406282d8625a12a2085466720c1bda8100465f9775ebd3f38ce"
+    },
+    {
+      "binary": false,
+      "bytes": 4023,
+      "family": "code",
+      "language": "Rust",
+      "lines": 106,
+      "path": "crates/grok_cdiss/tests/context_pin.rs",
+      "sha256": "a07ddee7646b0672dcef9702f51d44890ef2ff20f9c8489d59bcce8082f5c69a"
+    },
+    {
+      "binary": false,
+      "bytes": 2102527,
+      "family": "config",
+      "language": "JSON",
+      "lines": 1,
+      "path": "crates/grok_cdiss/tests/fixtures/joe-bank.json",
+      "sha256": "55187a7cfc9a32bc955e1934fb8341e8c793b7085ad249fb1e5e631920749802"
+    },
+    {
+      "binary": false,
+      "bytes": 2102877,
+      "family": "config",
+      "language": "JSON",
+      "lines": 1,
+      "path": "crates/grok_cdiss/tests/fixtures/joe-conditional.json",
+      "sha256": "1a99de5c6dfa619795690708bb6b37391aa6374a954540b45ba20e156d936435"
+    },
+    {
+      "binary": false,
+      "bytes": 2117995,
+      "family": "config",
+      "language": "JSON",
+      "lines": 1,
+      "path": "crates/grok_cdiss/tests/fixtures/joe-context-pin.json",
+      "sha256": "0db19fd14efc10648bf869633059f085ef26c6f5849abd41d7a1ee5d1481c935"
+    },
+    {
+      "binary": false,
+      "bytes": 2102748,
+      "family": "config",
+      "language": "JSON",
+      "lines": 1,
+      "path": "crates/grok_cdiss/tests/fixtures/joe-negative.json",
+      "sha256": "268321e167137f97ea4d9d561a79d3dc4960e115dddddd16d8007ae38afad18c"
+    },
+    {
+      "binary": false,
+      "bytes": 2102641,
+      "family": "config",
+      "language": "JSON",
+      "lines": 1,
+      "path": "crates/grok_cdiss/tests/fixtures/joe-passive.json",
+      "sha256": "ce9d8f875b8ab52e962f473cdaec1e88dc79f97b0831d2527f76c8ac99e831ee"
+    },
+    {
+      "binary": false,
+      "bytes": 7501,
+      "family": "config",
+      "language": "JSON",
+      "lines": 1,
+      "path": "crates/grok_cdiss/tests/fixtures/source-root-collision.json",
+      "sha256": "d10fdb23ba5a86e52b540a994511c7750585596c6c8a848c6ff21a8bf25be75a"
+    },
+    {
+      "binary": false,
+      "bytes": 11771,
+      "family": "code",
+      "language": "Rust",
+      "lines": 351,
+      "path": "crates/grok_cdiss/tests/math.rs",
+      "sha256": "564dac6d0a5b51e3bd8b122a70e2a24ffb632e5001b3d654c14cc95b4fbb829c"
+    },
+    {
+      "binary": false,
+      "bytes": 11658,
+      "family": "code",
+      "language": "Rust",
+      "lines": 285,
+      "path": "crates/grok_cdiss/tests/word_shapes.rs",
+      "sha256": "8fbfd4a523f6b6371be7e211e1e13bbff92e830510a2c23e97d8c19a81b1d0b8"
+    },
+    {
+      "binary": false,
+      "bytes": 522,
+      "family": "config",
+      "language": "TOML",
+      "lines": 22,
+      "path": "crates/grok_cli_wrapper/Cargo.toml",
+      "sha256": "afd2f764bcd7d2d8619d3a9429c7c7ad44323dafe64658ef46009a5b8f8437b8"
+    },
+    {
+      "binary": false,
+      "bytes": 21035,
+      "family": "code",
+      "language": "Rust",
+      "lines": 660,
+      "path": "crates/grok_cli_wrapper/src/auth.rs",
+      "sha256": "e6c7eda0f866f0338b6daf6b07ec67faf35915010a3540095f0e8ae298dda11d"
+    },
+    {
+      "binary": false,
+      "bytes": 16233,
+      "family": "code",
+      "language": "Rust",
+      "lines": 453,
+      "path": "crates/grok_cli_wrapper/src/backend_auth.rs",
+      "sha256": "12341de7dcb554a3fc5f4593994c2c4d69018f59ca273f5e3b24f734ae5a5786"
+    },
+    {
+      "binary": false,
+      "bytes": 899,
+      "family": "code",
+      "language": "Rust",
+      "lines": 36,
+      "path": "crates/grok_cli_wrapper/src/inspect.rs",
+      "sha256": "ca20af57f8f76637b47bb4e6e6c0be2c15b40ae381a58f553104c7c5c36922fc"
+    },
+    {
+      "binary": false,
+      "bytes": 14848,
+      "family": "code",
+      "language": "Rust",
+      "lines": 476,
+      "path": "crates/grok_cli_wrapper/src/lib.rs",
+      "sha256": "6144cd13038d55d1ea2f16af2a7eaa55584a6ce81a508377f48c7eb931fa2921"
+    },
+    {
+      "binary": false,
+      "bytes": 392,
+      "family": "code",
+      "language": "Rust",
+      "lines": 14,
+      "path": "crates/grok_cli_wrapper/src/spawn_opts.rs",
+      "sha256": "dc82f67a477a4c1767fedf95fb96e9a0af94fc5315bff24f64fda4f0d91b0e61"
+    },
+    {
+      "binary": false,
+      "bytes": 522,
+      "family": "config",
+      "language": "TOML",
+      "lines": 21,
+      "path": "crates/grok_config/Cargo.toml",
+      "sha256": "17fd5443278b89945ab02dbccba84db53e091384e8db91b3816b0dd0330456e1"
+    },
+    {
+      "binary": false,
+      "bytes": 9753,
+      "family": "code",
+      "language": "Rust",
+      "lines": 309,
+      "path": "crates/grok_config/src/backends.rs",
+      "sha256": "a42a1cee7589f3bad89c36a21a3951bbbd8b0094aaad9db0a5446000cb4f17eb"
+    },
+    {
+      "binary": false,
+      "bytes": 2188,
+      "family": "code",
+      "language": "Rust",
+      "lines": 68,
+      "path": "crates/grok_config/src/env_bootstrap.rs",
+      "sha256": "243130a26e6779577ae7899334e862a5d082fb39a6cc70981092ed5b0f53c796"
+    },
+    {
+      "binary": false,
+      "bytes": 18548,
+      "family": "code",
+      "language": "Rust",
+      "lines": 520,
+      "path": "crates/grok_config/src/lib.rs",
+      "sha256": "9563b66a5f19d030bf3e3f9a8ac74075529e6d6b78d1ebdfd291e1b765aa625f"
+    },
+    {
+      "binary": false,
+      "bytes": 3644,
+      "family": "code",
+      "language": "Rust",
+      "lines": 110,
+      "path": "crates/grok_config/src/paths.rs",
+      "sha256": "5ce1df74eb3875e9215fe8af4359e5419754d66d66173f720d140485795b3604"
+    },
+    {
+      "binary": false,
+      "bytes": 1994,
+      "family": "code",
+      "language": "Rust",
+      "lines": 62,
+      "path": "crates/grok_config/src/sandbox.rs",
+      "sha256": "04006ed73578d980894c83278e5b87238168d710c70c209691c31d04aebe3afe"
+    },
+    {
+      "binary": false,
+      "bytes": 756,
+      "family": "config",
+      "language": "TOML",
+      "lines": 26,
+      "path": "crates/grok_control_core/Cargo.toml",
+      "sha256": "29b5772cf70b92468744caaaf1d56e4808d06f0cdebf1370724b1d891be2629f"
+    },
+    {
+      "binary": false,
+      "bytes": 810,
+      "family": "code",
+      "language": "Rust",
+      "lines": 28,
+      "path": "crates/grok_control_core/src/error.rs",
+      "sha256": "ebdfedf4cd1f870d2afaa898f6cfec6c92dbd530eb92b38d05a701d714547924"
+    },
+    {
+      "binary": false,
+      "bytes": 2224,
+      "family": "code",
+      "language": "Rust",
+      "lines": 74,
+      "path": "crates/grok_control_core/src/handle.rs",
+      "sha256": "54c6dd5385ad027565f42e62d66072c76d391b989b8e1cfc3f29df0856758243"
+    },
+    {
+      "binary": false,
+      "bytes": 397,
+      "family": "code",
+      "language": "Rust",
+      "lines": 14,
+      "path": "crates/grok_control_core/src/lib.rs",
+      "sha256": "b1297829491a78fe493d0ddf749a291a6a48a0bb4df5aad9fa4917cc7abb593c"
+    },
+    {
+      "binary": false,
+      "bytes": 3852,
+      "family": "code",
+      "language": "Rust",
+      "lines": 111,
+      "path": "crates/grok_control_core/src/options.rs",
+      "sha256": "c85a34f5ce9f9296a4dfcc96ce5ed3a2f0efc67f7cc7dfea62611a95d1281dc4"
+    },
+    {
+      "binary": false,
+      "bytes": 29093,
+      "family": "code",
+      "language": "Rust",
+      "lines": 752,
+      "path": "crates/grok_control_core/src/registry.rs",
+      "sha256": "0dba697aec5aaee2fa8896dfa838b3ff4412173145321b85bdcfa58e0c746ec0"
+    },
+    {
+      "binary": false,
+      "bytes": 448,
+      "family": "config",
+      "language": "TOML",
+      "lines": 20,
+      "path": "crates/grok_diff/Cargo.toml",
+      "sha256": "73618965960a1cefa440c9494814cd5a9f086b0d06b2b1e8099188441599f5c8"
+    },
+    {
+      "binary": false,
+      "bytes": 6104,
+      "family": "code",
+      "language": "Rust",
+      "lines": 212,
+      "path": "crates/grok_diff/src/lib.rs",
+      "sha256": "d1589bdd9c15576609e6a12358ab3f55bf1e81707807f890789281f6b4280845"
+    },
+    {
+      "binary": false,
+      "bytes": 472,
+      "family": "config",
+      "language": "TOML",
+      "lines": 19,
+      "path": "crates/grok_events/Cargo.toml",
+      "sha256": "43f912a599e3f5758ae13ddec86e709b789ec8b01e5ed8096ef980f8475e1ee6"
+    },
+    {
+      "binary": false,
+      "bytes": 7458,
+      "family": "code",
+      "language": "Rust",
+      "lines": 165,
+      "path": "crates/grok_events/src/diagnostics.rs",
+      "sha256": "f0a65c5c5fb2fa447562f168c80be7cd04e788b3793db9be717f8ec45c080aab"
+    },
+    {
+      "binary": false,
+      "bytes": 7318,
+      "family": "code",
+      "language": "Rust",
+      "lines": 293,
+      "path": "crates/grok_events/src/lib.rs",
+      "sha256": "1a71ec9572a35c854bed61146a952ce6eaa063ab453f3bbb27a20bc19972816f"
+    },
+    {
+      "binary": false,
+      "bytes": 528,
+      "family": "config",
+      "language": "TOML",
+      "lines": 20,
+      "path": "crates/grok_extensions/Cargo.toml",
+      "sha256": "6589fe7c29deece935d88a4894c200cc2064f3cf253acc3fd36a61457605bcd7"
+    },
+    {
+      "binary": false,
+      "bytes": 9912,
+      "family": "code",
+      "language": "Rust",
+      "lines": 328,
+      "path": "crates/grok_extensions/src/lib.rs",
+      "sha256": "cf3b52513ec5b35030e9fd3455adfdf983de0e63fc4976459ffd3b2cda101800"
+    },
+    {
+      "binary": false,
+      "bytes": 691,
+      "family": "config",
+      "language": "TOML",
+      "lines": 25,
+      "path": "crates/grok_mcp/Cargo.toml",
+      "sha256": "3bf1cf3002e7e268a12ea43c10250959cfa68dde660fb5e6a45a7c45a47275a0"
+    },
+    {
+      "binary": false,
+      "bytes": 12300,
+      "family": "code",
+      "language": "Rust",
+      "lines": 365,
+      "path": "crates/grok_mcp/src/catalog.rs",
+      "sha256": "8b46cb37e78c2b2c1f851ff535b056b5bca452713d1ca2abab8873057ba94ea1"
+    },
+    {
+      "binary": false,
+      "bytes": 7031,
+      "family": "code",
+      "language": "Rust",
+      "lines": 214,
+      "path": "crates/grok_mcp/src/credentials.rs",
+      "sha256": "5b06b15e57ee5d623f88bf766b16bc8d9c0e01f11fa795ce401adb4ef752295c"
+    },
+    {
+      "binary": false,
+      "bytes": 4938,
+      "family": "code",
+      "language": "Rust",
+      "lines": 150,
+      "path": "crates/grok_mcp/src/injection.rs",
+      "sha256": "400717d184debcc6dd8f43ef54df053c49ede222a5614a14da9137b62c3095e3"
+    },
+    {
+      "binary": false,
+      "bytes": 911,
+      "family": "code",
+      "language": "Rust",
+      "lines": 25,
+      "path": "crates/grok_mcp/src/lib.rs",
+      "sha256": "5c7bee2937bd4a4f16cbd0b297bbfb026fee5fd9f1ef42e38f42c7a277fe6e06"
+    },
+    {
+      "binary": false,
+      "bytes": 28406,
+      "family": "code",
+      "language": "Rust",
+      "lines": 807,
+      "path": "crates/grok_mcp/src/manager.rs",
+      "sha256": "bd3c6337d5dd64fb25569a3ac108911734536ef67d7c42cdaf8ede7d92371234"
+    },
+    {
+      "binary": false,
+      "bytes": 9172,
+      "family": "code",
+      "language": "Rust",
+      "lines": 267,
+      "path": "crates/grok_mcp/src/security.rs",
+      "sha256": "a7f0e1dcc2a895abcc8b280b16808cf62314ca89926646a1f8a3946fd966f096"
+    },
+    {
+      "binary": false,
+      "bytes": 11989,
+      "family": "code",
+      "language": "Rust",
+      "lines": 359,
+      "path": "crates/grok_mcp/src/types.rs",
+      "sha256": "689ff3f85088bc8966c0b74363c39128445fb0629dd835b605d19786309f762d"
+    },
+    {
+      "binary": false,
+      "bytes": 448,
+      "family": "config",
+      "language": "TOML",
+      "lines": 19,
+      "path": "crates/grok_memory/Cargo.toml",
+      "sha256": "a48695b2ad657150d487f89dca2d4d455ceae0b10f6cbea6020b22bc861d106c"
+    },
+    {
+      "binary": false,
+      "bytes": 6186,
+      "family": "code",
+      "language": "Rust",
+      "lines": 196,
+      "path": "crates/grok_memory/src/lib.rs",
+      "sha256": "bbeca4e1e25f554418a8cf9295babbd3e15e543b030c2e6004a83642989bcd30"
+    },
+    {
+      "binary": false,
+      "bytes": 389,
+      "family": "config",
+      "language": "TOML",
+      "lines": 16,
+      "path": "crates/grok_permissions/Cargo.toml",
+      "sha256": "adf20ecf68c07f26c1a30225bf58880d110419fc772736a230b1316eb8e88ddd"
+    },
+    {
+      "binary": false,
+      "bytes": 9862,
+      "family": "code",
+      "language": "Rust",
+      "lines": 326,
+      "path": "crates/grok_permissions/src/lib.rs",
+      "sha256": "33f074230399e1abb0f8cdcebc558429bab63dfff5c1df6b8d65bf4da0247cf4"
+    },
+    {
+      "binary": false,
+      "bytes": 424,
+      "family": "config",
+      "language": "TOML",
+      "lines": 18,
+      "path": "crates/grok_persistence/Cargo.toml",
+      "sha256": "b988f00725e0c2f94e0f382dcf68f2e64043c0e837ead81e8065389c7a361df9"
+    },
+    {
+      "binary": false,
+      "bytes": 28914,
+      "family": "code",
+      "language": "Rust",
+      "lines": 751,
+      "path": "crates/grok_persistence/src/lib.rs",
+      "sha256": "1c6a7c4c2f31bcbbcd21bfb4dc105876b018958d436fce9677fb3b9e697a3a57"
+    },
+    {
+      "binary": false,
+      "bytes": 529,
+      "family": "config",
+      "language": "TOML",
+      "lines": 20,
+      "path": "crates/grok_scheduler/Cargo.toml",
+      "sha256": "31e750bbcc9cd2de14c3aa689501bd7ffd19aa3de8fd0549848d48c76af8ac84"
+    },
+    {
+      "binary": false,
+      "bytes": 14407,
+      "family": "code",
+      "language": "Rust",
+      "lines": 470,
+      "path": "crates/grok_scheduler/src/lib.rs",
+      "sha256": "2458c331b0d831e8a91ad0e08374a2e45caef6ceaa267570868715fe8dcaad93"
+    },
+    {
+      "binary": false,
+      "bytes": 344,
+      "family": "config",
+      "language": "TOML",
+      "lines": 14,
+      "path": "crates/grok_workflows/Cargo.toml",
+      "sha256": "09fcacca3eba61a1afe4c110cf8ce13d67215ba4da2614cc819af7e2c531527d"
+    },
+    {
+      "binary": false,
+      "bytes": 17233,
+      "family": "code",
+      "language": "Rust",
+      "lines": 488,
+      "path": "crates/grok_workflows/src/coordination.rs",
+      "sha256": "0b27d8cc25986089e5f31acfff0b37a98d125712021696a621c6687c471fb6bb"
+    },
+    {
+      "binary": false,
+      "bytes": 27220,
+      "family": "code",
+      "language": "Rust",
+      "lines": 796,
+      "path": "crates/grok_workflows/src/lib.rs",
+      "sha256": "e1b150c41921576200313956ef9d55af7b6aa81d7cd65b1c4bc5f338e27b2101"
+    },
+    {
+      "binary": false,
+      "bytes": 12231,
+      "family": "code",
+      "language": "Rust",
+      "lines": 336,
+      "path": "crates/grok_workflows/src/progress.rs",
+      "sha256": "f0059a17e435a8ebd3267e7f9da1827b1ab01ac5429797448db7928264c1a26c"
+    },
+    {
+      "binary": false,
+      "bytes": 536,
+      "family": "config",
+      "language": "TOML",
+      "lines": 21,
+      "path": "crates/grok_worktree/Cargo.toml",
+      "sha256": "0937843e10f0d36bbb2af2e917db79ba00c7dda0e760a8c86fde6e45c2c7a191"
+    },
+    {
+      "binary": false,
+      "bytes": 21558,
+      "family": "code",
+      "language": "Rust",
+      "lines": 646,
+      "path": "crates/grok_worktree/src/lib.rs",
+      "sha256": "7a6c4c28830cc5572bddcfacdc92b97c086d1dae6150aad45052501b5ecb7102"
+    },
+    {
+      "binary": true,
+      "bytes": 77523,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "design-assets/logo-status.png",
+      "sha256": "aa1d7e801a1905bec1f4ab1b3ed33e36f00f2d90b7d90f717cf660ae2e07ea8a"
+    },
+    {
+      "binary": true,
+      "bytes": 138596,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "design-assets/logo-with-bg.png",
+      "sha256": "791f4816bb57d2e941265d6e1df923cdc322370581ffc100993ee0439e22f74f"
+    },
+    {
+      "binary": true,
+      "bytes": 77523,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "design-assets/logo.png",
+      "sha256": "aa1d7e801a1905bec1f4ab1b3ed33e36f00f2d90b7d90f717cf660ae2e07ea8a"
+    },
+    {
+      "binary": true,
+      "bytes": 293516,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "design-assets/platonic-solids.glb",
+      "sha256": "8956f05cb737636679f0f61bf6eacc63fe4672645af4f02c0a549b978977f0a7"
+    },
+    {
+      "binary": false,
+      "bytes": 4201,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 31,
+      "path": "docs/REVIEWED_BUILD_PLAN.md",
+      "sha256": "3a396d553e67ae34b90cce81ed06939a9fb5bd04047f89b107b5610a1ea182ab"
+    },
+    {
+      "binary": false,
+      "bytes": 7757,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 40,
+      "path": "docs/cdiss/CONTRACT.md",
+      "sha256": "fdab309e7a6831105a8cedb7ca38b3f0c35d6aba0f67321965cb071c24ae24d4"
+    },
+    {
+      "binary": false,
+      "bytes": 6686,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 109,
+      "path": "docs/cdiss/FULL_CHAIN_RECALL_CASES.md",
+      "sha256": "04aa15f651787d8b90b7b9dc10b1a6fddf8f69df2a15b6308de426f3c5826610"
+    },
+    {
+      "binary": false,
+      "bytes": 6196,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 30,
+      "path": "docs/cdiss/FULL_CHAIN_RETRIEVAL_PLAN.md",
+      "sha256": "fa74995313c397a0c837ea71484d8716939e581734c306915f7fb849a22fff4d"
+    },
+    {
+      "binary": false,
+      "bytes": 9230,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 143,
+      "path": "docs/cdiss/FULL_CHAIN_RETRIEVAL_RESULTS.md",
+      "sha256": "c23499d1d1ed5245f5b42bab07ded12e039a0394d6b72d5c5a9dd4d92ab126eb"
+    },
+    {
+      "binary": false,
+      "bytes": 8492,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 43,
+      "path": "docs/cdiss/HISTORY_BENCHMARK.md",
+      "sha256": "cf8b4f5c525ae5de511ee560c684b5fc1440d368df14ca082657fe177db0de6b"
+    },
+    {
+      "binary": false,
+      "bytes": 3994,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 21,
+      "path": "docs/cdiss/HISTORY_RESEARCH_PLAN.md",
+      "sha256": "7299b88ffdeddfc89a9f7b9b2a0e404a8a8a79a2071b66ea881d87bab7588107"
+    },
+    {
+      "binary": false,
+      "bytes": 3864,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 27,
+      "path": "docs/cdiss/INTEGRATION_PLAN.md",
+      "sha256": "8110f46ef44a749ad44de33c3feeef93a0f46cebef0cf390110c5002faa80ac2"
+    },
+    {
+      "binary": false,
+      "bytes": 6575,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 107,
+      "path": "docs/cdiss/MEANING_MEMORY_INTEGRATION.md",
+      "sha256": "bee8d592018f3bb84226f02f4711ad92bd39c1e451894a926572d1ecbbb0c6cd"
+    },
+    {
+      "binary": false,
+      "bytes": 10167,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 49,
+      "path": "docs/cdiss/MEMORY_PORT.md",
+      "sha256": "e05d2a81e9c4f57723b8abc6c70414b4d9e11b7e216af5165f5dc925afe507e3"
+    },
+    {
+      "binary": false,
+      "bytes": 6679,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 108,
+      "path": "docs/cdiss/RECALL_EVALUATION_CASES.md",
+      "sha256": "c0e346ab1d8d825870c12d4616e392d9254de3af907bfe732d015e2b373ebc04"
+    },
+    {
+      "binary": false,
+      "bytes": 10856,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 60,
+      "path": "docs/cdiss/RECALL_EXPERIMENT_PLAN.md",
+      "sha256": "2137fed0d1831da100ccd991f05a117ea3eb138698f8a6160628695f6966baab"
+    },
+    {
+      "binary": false,
+      "bytes": 10307,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 73,
+      "path": "docs/cdiss/RECALL_EXPERIMENT_RESULTS.md",
+      "sha256": "ff95879179d6c9d448312d16e4821fe4ed9eb4e191cb8150ecbd4748e2f09299"
+    },
+    {
+      "binary": false,
+      "bytes": 8284,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 44,
+      "path": "docs/cdiss/SOURCE_CONCEPT_CANDIDATES.md",
+      "sha256": "3bf367d589f8af5d5b03dd10e33be5a8cd1d773e2b79e923743b479f7c3b7833"
+    },
+    {
+      "binary": false,
+      "bytes": 6122,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 35,
+      "path": "docs/cdiss/WORD_SHAPES.md",
+      "sha256": "d3cef6f19e09351f779fd4297585740a630269ea331d5feb243f49db18db25ab"
+    },
+    {
+      "binary": false,
+      "bytes": 1698,
+      "family": "code",
+      "language": "Python",
+      "lines": 27,
+      "path": "docs/cdiss/check_scipy_parity.py",
+      "sha256": "dbc9b605602fb3c5e9ebff1e885e3a8abe5f2abe4496fe7b0a94f290bdffccf0"
+    },
+    {
+      "binary": false,
+      "bytes": 808,
+      "family": "config",
+      "language": "JSON",
+      "lines": 26,
+      "path": "docs/cdiss/fixtures/MANIFEST.json",
+      "sha256": "288269337bafe76f959e9fda03d1e303779288a276fe453a528b1fe0808db019"
+    },
+    {
+      "binary": false,
+      "bytes": 5833,
+      "family": "code",
+      "language": "Python",
+      "lines": 48,
+      "path": "docs/cdiss/generate_fixtures.py",
+      "sha256": "9fda5283b08d66f8bd559351538849b0e7f9098d0cc824bd7acec8178ab9491d"
+    },
+    {
+      "binary": false,
+      "bytes": 23016,
+      "family": "code",
+      "language": "Python",
+      "lines": 363,
+      "path": "docs/cdiss/history_benchmark.py",
+      "sha256": "a251bd21f010a767d0334c0cef21852ccf7fc23bb7c770810f03b7367c1d443c"
+    },
+    {
+      "binary": false,
+      "bytes": 2175,
+      "family": "config",
+      "language": "JSON",
+      "lines": 73,
+      "path": "docs/cdiss/research-results.json",
+      "sha256": "45636f7fa91ab3b77a8e9af4b90666b9f6237f9da7fb2d61f82c0741b271cfd0"
+    },
+    {
+      "binary": false,
+      "bytes": 293,
+      "family": "config",
+      "language": "JSON",
+      "lines": 8,
+      "path": "docs/cdiss/scipy-parity-results.json",
+      "sha256": "7b10aec00413342eaf55ffff76bce8f56c5fc46d185698505380d03e9c1b6cf9"
+    },
+    {
+      "binary": true,
+      "bytes": 714456,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/grok_build_tauri_multi_agent_plan.zip",
+      "sha256": "2ad03bd915a13a53916473949f50be1fd4d529101bb0057f426721b5f240bd9e"
+    },
+    {
+      "binary": false,
+      "bytes": 1043,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 29,
+      "path": "docs/mcp_plans/mcp_build_plans/browser_playwright/browser_playwright_mcp_build_plan.md",
+      "sha256": "5367c0960d824f081a953e5df76c41aa43508eee633bd477af36de4ce699dde0"
+    },
+    {
+      "binary": true,
+      "bytes": 114247,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/mcp_plans/mcp_build_plans/browser_playwright/browser_playwright_mcp_build_plan.pdf",
+      "sha256": "6dae8ea2fdf257951a2fae3942c19f3a0ad49ac40f0e8b093fc90df2bba05aee"
+    },
+    {
+      "binary": false,
+      "bytes": 1116,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 29,
+      "path": "docs/mcp_plans/mcp_build_plans/custom_internal/custom_internal_mcp_build_plan.md",
+      "sha256": "3d369ebf2448f421eecaddc2d2bab177519da9d748055b671422f04ae3af9475"
+    },
+    {
+      "binary": true,
+      "bytes": 112619,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/mcp_plans/mcp_build_plans/custom_internal/custom_internal_mcp_build_plan.pdf",
+      "sha256": "f124bf5ea02458b8bf0840967d05be62c2e61d1c9d02e8030530264a9b8e2d9d"
+    },
+    {
+      "binary": false,
+      "bytes": 2907,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 66,
+      "path": "docs/mcp_plans/mcp_build_plans/filesystem/filesystem_mcp_build_plan.md",
+      "sha256": "cca2a3441da732e380148288ee5da3755a5c509b5cd23f2745be91efa904a0c9"
+    },
+    {
+      "binary": true,
+      "bytes": 125555,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/mcp_plans/mcp_build_plans/filesystem/filesystem_mcp_build_plan.pdf",
+      "sha256": "baa3e3eadff6ab6697cfd0edfab404d1542d44715a713f5a8f9d1ae5f683c929"
+    },
+    {
+      "binary": false,
+      "bytes": 1376,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 42,
+      "path": "docs/mcp_plans/mcp_build_plans/github/github_mcp_build_plan.md",
+      "sha256": "fc20e28ab1da39d91a9fe352cfad48161e26697e96cbbd618426378600111df0"
+    },
+    {
+      "binary": true,
+      "bytes": 117849,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/mcp_plans/mcp_build_plans/github/github_mcp_build_plan.pdf",
+      "sha256": "f5a9be1bb23cce258f50a24714bc364327ba5949a6e7eb130974acd4129c11cd"
+    },
+    {
+      "binary": false,
+      "bytes": 1209,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 33,
+      "path": "docs/mcp_plans/mcp_build_plans/grok_build_mcp/grok_build_mcp_build_plan.md",
+      "sha256": "be65939ee7869efb47370538916edff2f71d1e241b47af6baa45a6b0aaa43886"
+    },
+    {
+      "binary": true,
+      "bytes": 114790,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/mcp_plans/mcp_build_plans/grok_build_mcp/grok_build_mcp_build_plan.pdf",
+      "sha256": "b892107008f3d238f2d70e916fdb1111a7259e4330b8fd26df12ae3b9ca315f2"
+    },
+    {
+      "binary": false,
+      "bytes": 2576,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 51,
+      "path": "docs/mcp_plans/mcp_build_plans/integrator/orchestrator_prompt.md",
+      "sha256": "030ed72dd8b2106441d4a064b220403fbf6a6006ffb56788207de5f8328fcad6"
+    },
+    {
+      "binary": true,
+      "bytes": 120153,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/mcp_plans/mcp_build_plans/integrator/orchestrator_prompt.pdf",
+      "sha256": "2f516309eda25ca28f2886e528ed41bbb573374d3828a5997ac0f454d0948e85"
+    },
+    {
+      "binary": false,
+      "bytes": 953,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 28,
+      "path": "docs/mcp_plans/mcp_build_plans/linear/linear_mcp_build_plan.md",
+      "sha256": "3656f224795ce792bc6f4927fd3f57cb97a60b35a4e7c8bbabb75d104054c75b"
+    },
+    {
+      "binary": true,
+      "bytes": 112556,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/mcp_plans/mcp_build_plans/linear/linear_mcp_build_plan.pdf",
+      "sha256": "25d3b36cf811a1561736a0ff8c101b59b0eb99044b2394f1ed02a15078a3c5cd"
+    },
+    {
+      "binary": false,
+      "bytes": 1024,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 32,
+      "path": "docs/mcp_plans/mcp_build_plans/x_twitter/x_twitter_mcp_build_plan.md",
+      "sha256": "1dbaa698cf4cdfd9db1b1159569d34a833191927fcf55d774e1b3ac1123325bf"
+    },
+    {
+      "binary": true,
+      "bytes": 114733,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/mcp_plans/mcp_build_plans/x_twitter/x_twitter_mcp_build_plan.pdf",
+      "sha256": "b1b22605d08aa552bd2531ae97743c951a8b3f218183fcd564977dd4f14778ea"
+    },
+    {
+      "binary": false,
+      "bytes": 4277,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 53,
+      "path": "docs/plan/README.md",
+      "sha256": "123312a456266e9e355fef60cc6006a0a5666e6e346ded188df39c5d3e632757"
+    },
+    {
+      "binary": true,
+      "bytes": 97054,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/plan/README.pdf",
+      "sha256": "bd26fba1693eb769f2594dddcbcc0210275e0c806eb5cf06c1ae83d1ba3ac296"
+    },
+    {
+      "binary": false,
+      "bytes": 7411,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 124,
+      "path": "docs/plan/advisories/multi_perspective_advisory_core_architecture.md",
+      "sha256": "0cef78eb61b0e6fa1e4c52da9ce90f8e4459802899a1b82709b11733881d0349"
+    },
+    {
+      "binary": true,
+      "bytes": 109475,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/plan/advisories/multi_perspective_advisory_core_architecture.pdf",
+      "sha256": "5e1e4f588fbfe6df2a79e4bcf13e59bfd5ecf6445002c94c008a54cf5feec136"
+    },
+    {
+      "binary": false,
+      "bytes": 2396,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 41,
+      "path": "docs/plan/advisories/multi_perspective_advisory_extensions_memory_scheduler.md",
+      "sha256": "2a00f9e400a6e938545d35c2939a13a8d1da6811739f8a54f2cc133996b8f513"
+    },
+    {
+      "binary": true,
+      "bytes": 98963,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/plan/advisories/multi_perspective_advisory_extensions_memory_scheduler.pdf",
+      "sha256": "ca960176ba43fee06d30dfba94697fdc5a5f26a35e1d2183fb245417c6bba0cc"
+    },
+    {
+      "binary": false,
+      "bytes": 2401,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 72,
+      "path": "docs/plan/agent_definitions/agent_types.md",
+      "sha256": "6a31871e601b5430ba5e47a6640e22d1b9254e38ccbe7019d14e948bc2a8e502"
+    },
+    {
+      "binary": true,
+      "bytes": 122331,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/plan/agent_definitions/agent_types.pdf",
+      "sha256": "740196479617662c0e82ee3c0de694e854f41cb4a02911445e4de04636ea9ead"
+    },
+    {
+      "binary": false,
+      "bytes": 6075,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 114,
+      "path": "docs/plan/agent_swarm_architecture.md",
+      "sha256": "7185d9325fdd8483a36272748abf2f14c272da94d02e1a409b4dab787b5a3ddb"
+    },
+    {
+      "binary": true,
+      "bytes": 136322,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/plan/agent_swarm_architecture.pdf",
+      "sha256": "e65261cc0311e539a05243be2f6b0fc5ed79f67afc4d350c13b5c55d3110f291"
+    },
+    {
+      "binary": false,
+      "bytes": 4649,
+      "family": "code",
+      "language": "Rust",
+      "lines": 131,
+      "path": "docs/plan/code_sketches/acp/acp_client.rs",
+      "sha256": "0e9e4ce4cfc652df27516d0bee32d023e150603674fece28b63b8510785a538d"
+    },
+    {
+      "binary": false,
+      "bytes": 6735,
+      "family": "code",
+      "language": "Rust",
+      "lines": 201,
+      "path": "docs/plan/code_sketches/core/session_registry.rs",
+      "sha256": "81af21842a413c4967620d485f04b81285992d12d1a90bce23253f14296442d0"
+    },
+    {
+      "binary": false,
+      "bytes": 2230,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 17,
+      "path": "docs/plan/collaboration_progress.md",
+      "sha256": "28a16938da0e4cae012888c3efd7f7fda437bec5c404e3e385100476bc293499"
+    },
+    {
+      "binary": false,
+      "bytes": 3643,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 58,
+      "path": "docs/plan/meaning_memory.md",
+      "sha256": "28bf83626440a32380d3b7ac4178c3770ee4474114d9a82a937b79999ecf3d67"
+    },
+    {
+      "binary": false,
+      "bytes": 7400,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 143,
+      "path": "docs/plan/multi_phase_build_plan.md",
+      "sha256": "3ba4ed6c33b0cb42c9490096fe7fc42c264d039acfcb5492d9de573318c7ceee"
+    },
+    {
+      "binary": true,
+      "bytes": 132106,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "docs/plan/multi_phase_build_plan.pdf",
+      "sha256": "4e92cb914f6fd3d41897c4c77813e38e756417756be6dfffd3750dc1330fe84a"
+    },
+    {
+      "binary": false,
+      "bytes": 1493,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 7,
+      "path": "docs/plan/quiet_joe.md",
+      "sha256": "31aa46bb3de480fd99aa5108db5dc540e82fa032c5d00eb1568e879eef9469e8"
+    },
+    {
+      "binary": false,
+      "bytes": 3168,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 38,
+      "path": "docs/plan/see_cubed_play_surface.md",
+      "sha256": "e8299f2a882377f0a387256bc4571e3b6c39ad753bf7af71f4e3fc7ffad99ff9"
+    },
+    {
+      "binary": false,
+      "bytes": 24198,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 602,
+      "path": "docs/plan/status_and_bomb_animation_ux_plan.md",
+      "sha256": "424ef87c6c089cc417f982575926bf7d0ce76b8ce586084ec83b8ac302b1249d"
+    },
+    {
+      "binary": false,
+      "bytes": 4128,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 14,
+      "path": "docs/plan/word_shapes.md",
+      "sha256": "7be5464321a954bd071f24edb0b692d3a3486f9c9da662f4ae248585047028fe"
+    },
+    {
+      "binary": false,
+      "bytes": 2235,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 92,
+      "path": "examples/mcp_setup.md",
+      "sha256": "7e63af497b86c92eec3ef63489783053dbcb50647a631497879c1675ecef8498"
+    },
+    {
+      "binary": false,
+      "bytes": 199927,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 5431,
+      "path": "frontend/app.js",
+      "sha256": "239fe5d8c6b3b7e398679a29862198e13083f920f1761e6952e238372c0f0354"
+    },
+    {
+      "binary": false,
+      "bytes": 162,
+      "family": null,
+      "language": null,
+      "lines": 1,
+      "path": "frontend/assets/chevron.svg",
+      "sha256": "5f7d26d8a122f5535b4d88fafb8299030fdff9ca0cd9382b085136c0b01d78f9"
+    },
+    {
+      "binary": false,
+      "bytes": 81974,
+      "family": "config",
+      "language": "JSON",
+      "lines": 1,
+      "path": "frontend/assets/e8-scaffold.json",
+      "sha256": "f124fe8ff3bb6706a2013a72b2f90bc589c446e080c05085481a113fa77edd21"
+    },
+    {
+      "binary": false,
+      "bytes": 4794,
+      "family": "config",
+      "language": "JSON",
+      "lines": 187,
+      "path": "frontend/assets/joe/PROVENANCE.json",
+      "sha256": "81c95f0756ed95b84f8480f37ddf5b359e1b1d1d95b7dd66932bdbfd0370a7a7"
+    },
+    {
+      "binary": false,
+      "bytes": 9602,
+      "family": "config",
+      "language": "JSON",
+      "lines": 1,
+      "path": "frontend/assets/joe/wizard-joe-hd.json",
+      "sha256": "8eec43da58ffbe62cdeb70eeb6a2a5fa1ca61ce38955d13b422993d7d77c2664"
+    },
+    {
+      "binary": true,
+      "bytes": 935278,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "frontend/assets/joe/wizard-joe-hd.webp",
+      "sha256": "66acbdf69231597a9971a46caa4990317684826636bd356b06b6a7746346bf82"
+    },
+    {
+      "binary": true,
+      "bytes": 2004,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "frontend/assets/platonic-cube.glb",
+      "sha256": "23ccda6f6ca013d005cee3e150504df1c6332cea97560d8d09a818837bf4d4a7"
+    },
+    {
+      "binary": true,
+      "bytes": 3052,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "frontend/assets/platonic-dodecahedron.glb",
+      "sha256": "c496ff9807d8d4b87fbbccbf6334b4cdd66d6f43c3a25c08df48e7eb5027a31a"
+    },
+    {
+      "binary": true,
+      "bytes": 2948,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "frontend/assets/platonic-icosahedron.glb",
+      "sha256": "dde188321ab98dd54723226ff75ceefeee02bfcabcd944c51e6bd008d8df39cd"
+    },
+    {
+      "binary": true,
+      "bytes": 2000,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "frontend/assets/platonic-octahedron.glb",
+      "sha256": "9c5a2e9f618a60d90835a743d107e084aa2fddcebbb44c34d1ddfa93d2041355"
+    },
+    {
+      "binary": true,
+      "bytes": 3037,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "frontend/assets/platonic-solids-poster.png",
+      "sha256": "90784ba88308029fdba5d9ef9688e1efe2bfa96e206b199bc9b8784ec480a699"
+    },
+    {
+      "binary": true,
+      "bytes": 1696,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "frontend/assets/platonic-tetrahedron.glb",
+      "sha256": "3db55c290290524e5c7a29576b1e03a29a2040f9f5560ce6e50a0fe437003a01"
+    },
+    {
+      "binary": false,
+      "bytes": 1877,
+      "family": null,
+      "language": null,
+      "lines": 29,
+      "path": "frontend/assets/workshop.svg",
+      "sha256": "47b8aff4c62138b25b03e8f571c1780df95d76a3f9d83e3a314649a13bf6c497"
+    },
+    {
+      "binary": false,
+      "bytes": 18888,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 591,
+      "path": "frontend/bombs.css",
+      "sha256": "992b26b8297dbb1dee022cf01f60c987035793ab6cf1144c1cda349e4e259f92"
+    },
+    {
+      "binary": false,
+      "bytes": 33962,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 386,
+      "path": "frontend/builds.js",
+      "sha256": "e95947192343e90c7dd4eb8d49e067a8af68eccf05f85313d94e048479c9cd16"
+    },
+    {
+      "binary": false,
+      "bytes": 13202,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 215,
+      "path": "frontend/builds.test.mjs",
+      "sha256": "1d8161cb5b39527255eba8cab55ef09e1007998e6c06c495875775fa34fa2aa1"
+    },
+    {
+      "binary": false,
+      "bytes": 7429,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 121,
+      "path": "frontend/collaboration.js",
+      "sha256": "fe473576c265104a90d0cfa0b88c98b850d6df48e12f63cf23f7c805b842a52e"
+    },
+    {
+      "binary": false,
+      "bytes": 3347,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 44,
+      "path": "frontend/collaboration.test.mjs",
+      "sha256": "8ade238c643cdb3a8940f6d968ad918474fd1994576bf5d939f4207b02c8734c"
+    },
+    {
+      "binary": false,
+      "bytes": 1925,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 55,
+      "path": "frontend/diagnostics.js",
+      "sha256": "08fb2d4e71430908bd94184cea44738922eef8a413e0740fb6697646dce3caa6"
+    },
+    {
+      "binary": false,
+      "bytes": 1968,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 42,
+      "path": "frontend/diagnostics.test.mjs",
+      "sha256": "c63d9b5e92e3680598c3a191c6b07598f49322ccf759cb31f3ae027c6b74a345"
+    },
+    {
+      "binary": false,
+      "bytes": 1685,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 42,
+      "path": "frontend/explain-final.test.mjs",
+      "sha256": "5dd09a4316cd06ad2dae2a987004bbd6d7364d46dc6141ec08d9d752125c2b84"
+    },
+    {
+      "binary": false,
+      "bytes": 12335,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 194,
+      "path": "frontend/history.js",
+      "sha256": "7b7305fabfb1201ab784197f1a084c3fca6e5f982b448d095de566e2cf018e60"
+    },
+    {
+      "binary": false,
+      "bytes": 55258,
+      "family": "markup",
+      "language": "HTML",
+      "lines": 751,
+      "path": "frontend/index.html",
+      "sha256": "cef30d928e5ae923e6c028905eafdc909b501fa726c4b0e66f423b04a1ebcb5b"
+    },
+    {
+      "binary": false,
+      "bytes": 3200,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 29,
+      "path": "frontend/joe-companion.css",
+      "sha256": "78a98cdfa5c49a65273c91d243a638d8ce740d515a77bab78db73808e97f9480"
+    },
+    {
+      "binary": false,
+      "bytes": 22352,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 222,
+      "path": "frontend/joe-companion.js",
+      "sha256": "a116815dba9dc2bc79281e32daa4733b4d6f592fcd44d238183eb87c5cf25402"
+    },
+    {
+      "binary": false,
+      "bytes": 7527,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 94,
+      "path": "frontend/joe-companion.test.mjs",
+      "sha256": "ae64ed97272c35aee6804519976d68635bebb39bdc93b930ab39a50099f6000b"
+    },
+    {
+      "binary": false,
+      "bytes": 3005,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 80,
+      "path": "frontend/layout-reflow.test.mjs",
+      "sha256": "9864d90a75b98f8f3277dc7ad24d906388b67fd929ce76d596e63a7d9a86f18f"
+    },
+    {
+      "binary": false,
+      "bytes": 1319,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 16,
+      "path": "frontend/meaning-memory.css",
+      "sha256": "bc87f1ebc99ae2c640655e4cb5d5ae59b405c6cb49381715ae3e9092fcd21459"
+    },
+    {
+      "binary": false,
+      "bytes": 25774,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 249,
+      "path": "frontend/meaning-memory.js",
+      "sha256": "5176d4ecffaaae0d8ada66bd71196d998d59a1216a7bf41de6f698b4f8b773ab"
+    },
+    {
+      "binary": false,
+      "bytes": 14077,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 112,
+      "path": "frontend/meaning-memory.test.mjs",
+      "sha256": "b3dcbc701d36888c5f0f1a130ad0ec4cf0a57eb0bd2f864ce106f7cee2f06d3d"
+    },
+    {
+      "binary": false,
+      "bytes": 16717,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 186,
+      "path": "frontend/memory-recall.js",
+      "sha256": "6a577d8e923f9b6c7eba590e12d50a90ba8a5e3d8c7292f6eefaa189b718a011"
+    },
+    {
+      "binary": false,
+      "bytes": 8736,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 106,
+      "path": "frontend/memory-recall.test.mjs",
+      "sha256": "f2b7ced7fa658ee2997c3c241573fdd539486deba3363ecc546dc5ebad8b2336"
+    },
+    {
+      "binary": false,
+      "bytes": 9082,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 221,
+      "path": "frontend/observatory.css",
+      "sha256": "3041c2ae5e799bc653a51b72a1f834ee3127027016ccf7dd3d86a83b18195858"
+    },
+    {
+      "binary": false,
+      "bytes": 1683,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 42,
+      "path": "frontend/platonic-solids.test.mjs",
+      "sha256": "551bfdf9260fc31ee13623abcb1f458b01ceef3739a743311ce4f680f603cb83"
+    },
+    {
+      "binary": false,
+      "bytes": 16548,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 506,
+      "path": "frontend/presence.js",
+      "sha256": "62e409c7d714c10cd3676b1286f6972a147cef89b909c4bfe333144470538491"
+    },
+    {
+      "binary": false,
+      "bytes": 10439,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 172,
+      "path": "frontend/presence.test.mjs",
+      "sha256": "65189fec249059b68269e00d68e6215df76124fe2e69ff6d25d0a5d44cd6e05b"
+    },
+    {
+      "binary": false,
+      "bytes": 12143,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 272,
+      "path": "frontend/scheduler.js",
+      "sha256": "3c340c112cf560aca8cd9652b44751d27baecf55551920d16af6797efb28864d"
+    },
+    {
+      "binary": false,
+      "bytes": 8836,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 184,
+      "path": "frontend/sheet-surfaces.js",
+      "sha256": "53d3d6730057894d32c3004a1756fa09da6c00a08f60f10e5c958761219cee08"
+    },
+    {
+      "binary": false,
+      "bytes": 2167,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 50,
+      "path": "frontend/sheet-surfaces.test.mjs",
+      "sha256": "d6a7b8880e5c1ff7a964a31245ef781347d6545095e033ad51bdc7e0fe3fd6f1"
+    },
+    {
+      "binary": false,
+      "bytes": 4251,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 31,
+      "path": "frontend/spatial-faces.css",
+      "sha256": "c03b7c40129b8cb0040644ca3a6e057a5485c6cbdf176264603385dcf31de11d"
+    },
+    {
+      "binary": false,
+      "bytes": 22848,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 309,
+      "path": "frontend/spatial-faces.js",
+      "sha256": "0c16c7dd0443f2e28f676881247e96ed3b757447d1bc7a87d30fd4bd909cd54f"
+    },
+    {
+      "binary": false,
+      "bytes": 9463,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 103,
+      "path": "frontend/spatial-faces.test.mjs",
+      "sha256": "c14946a3503aa1b9d423891943d8feaff60e4b4229dadf06cf873c52b87b3247"
+    },
+    {
+      "binary": false,
+      "bytes": 17191,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 230,
+      "path": "frontend/spatial-host.js",
+      "sha256": "9ad5f15a8b5b2e96a0aa715af95c2e992dece8344b9bae204a920172ff9654e6"
+    },
+    {
+      "binary": false,
+      "bytes": 13695,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 169,
+      "path": "frontend/spatial-host.test.mjs",
+      "sha256": "f452372f2fdd1cd01e00fdbbbb537beace8da25defad853d1e836378c5a04b37"
+    },
+    {
+      "binary": false,
+      "bytes": 4256,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 41,
+      "path": "frontend/spatial-panels.css",
+      "sha256": "5c78ea7ee8f9fa2ece7970da75c8665e9f3d5a33055c9068e2891e0d99081674"
+    },
+    {
+      "binary": false,
+      "bytes": 14293,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 188,
+      "path": "frontend/spatial-panels.js",
+      "sha256": "d08094f00b4025dc08bb58ca9c4d440ad93f7a36d423fbfd1bb5828e3c0c316a"
+    },
+    {
+      "binary": false,
+      "bytes": 2616,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 40,
+      "path": "frontend/spatial-shell.css",
+      "sha256": "b048ab9160b71209a037827d7bbc0b92058ec62f221ab438425138cfe9ed3a07"
+    },
+    {
+      "binary": false,
+      "bytes": 5006,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 100,
+      "path": "frontend/spatial-shell.js",
+      "sha256": "103e54ef7b5069a6c1724c131f4e2f7bab6cec99778ef11cc46abd333182c3f2"
+    },
+    {
+      "binary": false,
+      "bytes": 8840,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 95,
+      "path": "frontend/spatial-world.css",
+      "sha256": "75bd05ae581db603d6e691a588e8262ea4903828bd9e7dce3f50419b115de8a7"
+    },
+    {
+      "binary": false,
+      "bytes": 57454,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 750,
+      "path": "frontend/spatial-world.js",
+      "sha256": "7eda6eb0788273fb77576e84e15fbf8c2d64461f76991a2f49b300b6affcfa06"
+    },
+    {
+      "binary": false,
+      "bytes": 9334,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 181,
+      "path": "frontend/spatial-world.test.mjs",
+      "sha256": "6f0abb6f4c9b6c58e10b325f77ea1d37a78f3558e126ce6464c2e13f2b5c77fb"
+    },
+    {
+      "binary": false,
+      "bytes": 5228,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 146,
+      "path": "frontend/stream-coalesce.test.mjs",
+      "sha256": "d1629d145518e08eceac378feab4bc4738bb61f948ee3e581bb00e0f32a1e68d"
+    },
+    {
+      "binary": false,
+      "bytes": 1881,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 43,
+      "path": "frontend/studio-entry.css",
+      "sha256": "cacac48cd51cc0f466001beec1f317285075c193f94b019dec86702e16ab9550"
+    },
+    {
+      "binary": false,
+      "bytes": 14101,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 243,
+      "path": "frontend/studio-entry.js",
+      "sha256": "6582d5ee41cfe3cf6533a9eb1794ae729e0b483db6efffb7e14ccd7e9e6d3b80"
+    },
+    {
+      "binary": false,
+      "bytes": 3669,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 61,
+      "path": "frontend/studio-entry.test.mjs",
+      "sha256": "6c58fed2c6c87e558dca1b87635600f8825ca24e98879bc155791f70bba56940"
+    },
+    {
+      "binary": false,
+      "bytes": 5573,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 129,
+      "path": "frontend/studio-motion.js",
+      "sha256": "3be381bbc365a244e38595a61eb89a2a63dd3d7eeb3e1de0959c142455a5e0b9"
+    },
+    {
+      "binary": false,
+      "bytes": 5722,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 114,
+      "path": "frontend/studio-motion.test.mjs",
+      "sha256": "856a90168743e005f165e7d8166804e2968f45070178791a71e1cee231e48b38"
+    },
+    {
+      "binary": false,
+      "bytes": 2810,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 128,
+      "path": "frontend/studio-play.css",
+      "sha256": "655a9597ce79ced566dbfd60e9b57f542bd73cecdc4b595808526766412baa86"
+    },
+    {
+      "binary": false,
+      "bytes": 9973,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 265,
+      "path": "frontend/studio-play.js",
+      "sha256": "5c9b6889a61a205a97950cde8ff846ca2ce54b227b1a1365ddeb47f343d7ae0c"
+    },
+    {
+      "binary": false,
+      "bytes": 6170,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 157,
+      "path": "frontend/studio-play.test.mjs",
+      "sha256": "817e611ae2168dde3c3d0a80b48ce07770c28511f2156cd5355e942823fafd7b"
+    },
+    {
+      "binary": false,
+      "bytes": 3273,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 62,
+      "path": "frontend/studio-tour.js",
+      "sha256": "caa43715eefb3277ae30ad693092a404165bdb62b5ca3aae1aacae8affb63841"
+    },
+    {
+      "binary": false,
+      "bytes": 1671,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 33,
+      "path": "frontend/studio-tour.test.mjs",
+      "sha256": "8533fb0135e1cd613171624325caa18d561ba0e9cfc12aa701dc89baea658282"
+    },
+    {
+      "binary": false,
+      "bytes": 65994,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 1707,
+      "path": "frontend/styles.css",
+      "sha256": "d9e33a375b83621054863ba3fc0e8816026661bf8ba616f1ffba2c00c93d913f"
+    },
+    {
+      "binary": false,
+      "bytes": 562,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 13,
+      "path": "frontend/thread-drafts.js",
+      "sha256": "e789042080c390ccc0e219293bbc75d0bd184533d7fd57d1ce254646e9083b5c"
+    },
+    {
+      "binary": false,
+      "bytes": 1009,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 16,
+      "path": "frontend/thread-drafts.test.mjs",
+      "sha256": "42fa492fe58c69b5376551a92a11e5289d5a8f1c7adda5329f7803ebe9b8ce5f"
+    },
+    {
+      "binary": false,
+      "bytes": 26752,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 348,
+      "path": "frontend/wizard-joe.js",
+      "sha256": "c0b4a839572b24818f0e68d813268094e6450969b49f995cac249d09725a762e"
+    },
+    {
+      "binary": false,
+      "bytes": 20206,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 293,
+      "path": "frontend/wizard-joe.test.mjs",
+      "sha256": "36d23a172618fabdd10b771443b6c72759bb72ac307e06d44ab6b75c4866e56f"
+    },
+    {
+      "binary": false,
+      "bytes": 5349,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 73,
+      "path": "frontend/word-shape-controls.js",
+      "sha256": "59a5f30d4deef493c105bad922d91eec1fee4ab3b28a3a4d6f70e50a1b792179"
+    },
+    {
+      "binary": false,
+      "bytes": 5230,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 62,
+      "path": "frontend/word-shape-controls.test.mjs",
+      "sha256": "cc4fd7d0cb61145b3dc1b58ca84aad5b076ae8428f5eaeb2ab4071c6308eda45"
+    },
+    {
+      "binary": false,
+      "bytes": 1984,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 23,
+      "path": "frontend/word-shapes.css",
+      "sha256": "45d37986cbd563bfded8a9df668cca824c2cc82c7ebcdacf6ce1f20d37e489b6"
+    },
+    {
+      "binary": false,
+      "bytes": 19954,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 243,
+      "path": "frontend/word-shapes.js",
+      "sha256": "b3c211c06bf4587dac841f150e884cacfcfb8b0b60ae582f9ccbd0f02ab73a46"
+    },
+    {
+      "binary": false,
+      "bytes": 15426,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 183,
+      "path": "frontend/word-shapes.test.mjs",
+      "sha256": "4eb9985a0917a8d37b57cdc0b2800219d0caed04624a463f7a9cde93ae4eaf69"
+    },
+    {
+      "binary": false,
+      "bytes": 10188,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 175,
+      "path": "frontend/world.css",
+      "sha256": "682fe7a2756ba08d445d0d5c5d4130a6517724f88552b9c953610f937f63dd6a"
+    },
+    {
+      "binary": false,
+      "bytes": 749,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 19,
+      "path": "frontend/world.js",
+      "sha256": "aeaa4794d05d5795da573ca3a26f5608ba9786ad89313e626ad4b9bb8a8b0fd1"
+    },
+    {
+      "binary": true,
+      "bytes": 932605,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "mcp_server_build_plans.zip",
+      "sha256": "6ce1fd738cdb474cb1da0037e4c4179ba6c3516c7619b5cf614ceb5f899be83f"
+    },
+    {
+      "binary": false,
+      "bytes": 9079,
+      "family": "code",
+      "language": "Python",
+      "lines": 155,
+      "path": "scripts/audit_recall_channels.py",
+      "sha256": "93485214002cbc3904ed974537dbdb52aeb0224fac32173a67e3338fd1299a0a"
+    },
+    {
+      "binary": false,
+      "bytes": 9579,
+      "family": "code",
+      "language": "Python",
+      "lines": 182,
+      "path": "scripts/audit_recall_experiment.py",
+      "sha256": "9ab735bfd0293e41ae1fd9a49d3aa49a02e00cc669e1da4bb34e73b7a3fbeca4"
+    },
+    {
+      "binary": false,
+      "bytes": 26401,
+      "family": "code",
+      "language": "Python",
+      "lines": 372,
+      "path": "scripts/full_chain_recall_cases.py",
+      "sha256": "f2c143a1ca5fe29a18db50b4d5d0224876e93af01b27184973d79e8d081acd1f"
+    },
+    {
+      "binary": false,
+      "bytes": 12911,
+      "family": "code",
+      "language": "Python",
+      "lines": 231,
+      "path": "scripts/full_chain_recall_experiment.py",
+      "sha256": "ec296d7eed3789c2f9fa77494d58606f4e89635b56230ca7fb99fa2920b3979b"
+    },
+    {
+      "binary": false,
+      "bytes": 26256,
+      "family": "code",
+      "language": "Python",
+      "lines": 517,
+      "path": "scripts/history_library.py",
+      "sha256": "609cfbb6976232d26873ccd762de1f2344d5fcace7ffc5a88944bdc643185f2b"
+    },
+    {
+      "binary": false,
+      "bytes": 1328,
+      "family": "infra",
+      "language": "Shell",
+      "lines": 48,
+      "path": "scripts/install.sh",
+      "sha256": "4cdc0f727bbbbe2263ca885578f40db5f5a54c08e6b43916a42998504f2206a7"
+    },
+    {
+      "binary": false,
+      "bytes": 35383,
+      "family": "code",
+      "language": "Python",
+      "lines": 723,
+      "path": "scripts/memory_recall.py",
+      "sha256": "06116081435518c63a732da565b94fd292748ee3dacbf9ce03401a4d2181e9cd"
+    },
+    {
+      "binary": false,
+      "bytes": 33257,
+      "family": "code",
+      "language": "Python",
+      "lines": 550,
+      "path": "scripts/recall_experiment.py",
+      "sha256": "6bda6fd8ff6d7744a3358e98c96438a4d4cabf43c0b3007a23ca5e13038a5b1e"
+    },
+    {
+      "binary": false,
+      "bytes": 12243,
+      "family": "code",
+      "language": "Python",
+      "lines": 203,
+      "path": "scripts/recall_experiment_bilingual.py",
+      "sha256": "cd0da3b1f3ca217b4b43352f75100417c44e31e6a658215c793ca71b09a3c5ef"
+    },
+    {
+      "binary": false,
+      "bytes": 14061,
+      "family": "code",
+      "language": "Python",
+      "lines": 255,
+      "path": "scripts/recall_experiment_cases.py",
+      "sha256": "4be40f361a9c8e578fba7701da9991eeee2f9ce34cc29f0d6c255e02315e4fc7"
+    },
+    {
+      "binary": false,
+      "bytes": 908,
+      "family": "infra",
+      "language": "Shell",
+      "lines": 35,
+      "path": "scripts/run.sh",
+      "sha256": "962f6c38a302c0a0ec25833982621bc75c324527f55ac014f5373aaa454931f3"
+    },
+    {
+      "binary": false,
+      "bytes": 21631,
+      "family": "code",
+      "language": "Python",
+      "lines": 418,
+      "path": "scripts/source_concept_candidates.py",
+      "sha256": "92c8b6e2cab4b43c28b9cb4649ded1b81644b44644e589e01b545f5c50987056"
+    },
+    {
+      "binary": false,
+      "bytes": 5134,
+      "family": "code",
+      "language": "Python",
+      "lines": 74,
+      "path": "scripts/structured_recall_questions.py",
+      "sha256": "f5f56d5cad6e29b8729a128f45089cdcf0b6a5a4dce38dac2139ca7eb709cfdd"
+    },
+    {
+      "binary": false,
+      "bytes": 1262,
+      "family": "code",
+      "language": "Python",
+      "lines": 34,
+      "path": "scripts/test_audit_recall_experiment.py",
+      "sha256": "e6713d8737362492d36ae2f5fe78a6e7fd52635fab0467ef699ea56f12c41860"
+    },
+    {
+      "binary": false,
+      "bytes": 9911,
+      "family": "code",
+      "language": "Python",
+      "lines": 186,
+      "path": "scripts/test_history_library.py",
+      "sha256": "156534acbd09ed0ff41d4238c6248890212f8b1b3fd1ef7f10a4d30351606140"
+    },
+    {
+      "binary": false,
+      "bytes": 27354,
+      "family": "code",
+      "language": "Python",
+      "lines": 511,
+      "path": "scripts/test_memory_recall.py",
+      "sha256": "6be25203b17885c5fab2dcd76463ae7c368a3bdb4721ab9d1de24db4309819b5"
+    },
+    {
+      "binary": false,
+      "bytes": 11001,
+      "family": "code",
+      "language": "Python",
+      "lines": 185,
+      "path": "scripts/test_recall_experiment.py",
+      "sha256": "5cc645c3b9991fec7a3779aa748502a3fb1c604aac0fd56c968b59476aa638ca"
+    },
+    {
+      "binary": false,
+      "bytes": 12695,
+      "family": "code",
+      "language": "Python",
+      "lines": 214,
+      "path": "scripts/test_source_concept_candidates.py",
+      "sha256": "33c5a1e0b875d521a23e7c7a1cbfd75a9018cc5dc78a1bd993ef517db5697d2f"
+    },
+    {
+      "binary": false,
+      "bytes": 2959,
+      "family": "code",
+      "language": "Python",
+      "lines": 35,
+      "path": "scripts/test_structured_recall_questions.py",
+      "sha256": "aada12a5e1394bc300d7dfb459d8bdd002bcbf9ed6a27a9c3f3dd82ed29bc3fe"
+    },
+    {
+      "binary": false,
+      "bytes": 18871,
+      "family": "code",
+      "language": "Python",
+      "lines": 309,
+      "path": "scripts/test_word_dictionary.py",
+      "sha256": "eb149c6ace3c0ba2c769e67e1bace6246ba6db0e677a725de2444eb320e88028"
+    },
+    {
+      "binary": false,
+      "bytes": 20485,
+      "family": "code",
+      "language": "Python",
+      "lines": 340,
+      "path": "scripts/word_dictionary.py",
+      "sha256": "9ac0f096530566740d564c5b07a0102e84362221578e1b9ae73316cc62d2d051"
+    },
+    {
+      "binary": false,
+      "bytes": 1589,
+      "family": "config",
+      "language": "TOML",
+      "lines": 46,
+      "path": "src-tauri/Cargo.toml",
+      "sha256": "c1f156f2ce05e158539f90cb83c22cc6c2768e9a58a77a6b0d18ab54f0d39aaf"
+    },
+    {
+      "binary": false,
+      "bytes": 172,
+      "family": "code",
+      "language": "Rust",
+      "lines": 5,
+      "path": "src-tauri/build.rs",
+      "sha256": "e172124038d2be280e3476441b91266b26f3eefa7311c7c9b41ae26305a2e5d3"
+    },
+    {
+      "binary": false,
+      "bytes": 280,
+      "family": "config",
+      "language": "JSON",
+      "lines": 13,
+      "path": "src-tauri/capabilities/default.json",
+      "sha256": "df330bc5251d1a3224da461b5e2121eb5ac61e1102570208e297a174245778b7"
+    },
+    {
+      "binary": false,
+      "bytes": 73725,
+      "family": "config",
+      "language": "JSON",
+      "lines": 1,
+      "path": "src-tauri/gen/schemas/acl-manifests.json",
+      "sha256": "2a4748317c0ab859659e2c017f63f65b619c6dffd4de51c15334c9970d3970f6"
+    },
+    {
+      "binary": false,
+      "bytes": 201,
+      "family": "config",
+      "language": "JSON",
+      "lines": 1,
+      "path": "src-tauri/gen/schemas/capabilities.json",
+      "sha256": "665c00805642ed2716017a492c95515d07bfae838f9bb96651d4bf74aad61be0"
+    },
+    {
+      "binary": false,
+      "bytes": 137527,
+      "family": "config",
+      "language": "JSON",
+      "lines": 2678,
+      "path": "src-tauri/gen/schemas/desktop-schema.json",
+      "sha256": "0b57b9068cc886bd9a2bd3b5d8cc58d85298398b94a69f546ed2d87e9dfc39d9"
+    },
+    {
+      "binary": false,
+      "bytes": 137527,
+      "family": "config",
+      "language": "JSON",
+      "lines": 2678,
+      "path": "src-tauri/gen/schemas/macOS-schema.json",
+      "sha256": "0b57b9068cc886bd9a2bd3b5d8cc58d85298398b94a69f546ed2d87e9dfc39d9"
+    },
+    {
+      "binary": true,
+      "bytes": 7572,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/128x128.png",
+      "sha256": "98acc1a9430434756ef365ecea6bac5264c991b7215a20efe7a2d7c1ac92d5f8"
+    },
+    {
+      "binary": true,
+      "bytes": 19562,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/128x128@2x.png",
+      "sha256": "aab7d680c3827294bebbbe424332c12ea51e01b14a6b53b036838c918e72e54e"
+    },
+    {
+      "binary": true,
+      "bytes": 1152,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/32x32.png",
+      "sha256": "ee4f8581d2a0d0195c2b9217d96e0b0636467f536ceea94b2582ca45c55ccc19"
+    },
+    {
+      "binary": true,
+      "bytes": 1152,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/AppIcon.iconset/diana.k@example.org",
+      "sha256": "ee4f8581d2a0d0195c2b9217d96e0b0636467f536ceea94b2582ca45c55ccc19"
+    },
+    {
+      "binary": true,
+      "bytes": 7572,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/AppIcon.iconset/icon_128x128.png",
+      "sha256": "98acc1a9430434756ef365ecea6bac5264c991b7215a20efe7a2d7c1ac92d5f8"
+    },
+    {
+      "binary": true,
+      "bytes": 533,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/AppIcon.iconset/icon_16x16.png",
+      "sha256": "cab29fd91749e5bdf708079cfa5abffaaa206a7f81f2d7e74f3f3ad6d7e4c4f4"
+    },
+    {
+      "binary": true,
+      "bytes": 19562,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/AppIcon.iconset/icon_256x256.png",
+      "sha256": "aab7d680c3827294bebbbe424332c12ea51e01b14a6b53b036838c918e72e54e"
+    },
+    {
+      "binary": true,
+      "bytes": 1152,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/AppIcon.iconset/icon_32x32.png",
+      "sha256": "ee4f8581d2a0d0195c2b9217d96e0b0636467f536ceea94b2582ca45c55ccc19"
+    },
+    {
+      "binary": true,
+      "bytes": 51252,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/AppIcon.iconset/icon_512x512.png",
+      "sha256": "108de9a18e801900ee5e53540f69a5d48fdac520d597cbf52b748387b3bfa926"
+    },
+    {
+      "binary": true,
+      "bytes": 2962,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/AppIcon.iconset/ivan.p@example.net",
+      "sha256": "7df6088237fdf379a1efc5c4342ad6bbb05bcaec0d64f09137e775af65a5f560"
+    },
+    {
+      "binary": true,
+      "bytes": 138596,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/AppIcon.iconset/walt.e@example.net",
+      "sha256": "791f4816bb57d2e941265d6e1df923cdc322370581ffc100993ee0439e22f74f"
+    },
+    {
+      "binary": true,
+      "bytes": 51252,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/AppIcon.iconset/wendy.h@example.net",
+      "sha256": "108de9a18e801900ee5e53540f69a5d48fdac520d597cbf52b748387b3bfa926"
+    },
+    {
+      "binary": true,
+      "bytes": 115847,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/app-icon-1024.png",
+      "sha256": "03774bfb7597fbbe85273f6dde620d8febc6b6101087769e5adb07d078631fba"
+    },
+    {
+      "binary": true,
+      "bytes": 115847,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/app-icon-master.png",
+      "sha256": "03774bfb7597fbbe85273f6dde620d8febc6b6101087769e5adb07d078631fba"
+    },
+    {
+      "binary": true,
+      "bytes": 138596,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/app-icon-rounded-1024.png",
+      "sha256": "791f4816bb57d2e941265d6e1df923cdc322370581ffc100993ee0439e22f74f"
+    },
+    {
+      "binary": true,
+      "bytes": 80216,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/icon.icns",
+      "sha256": "86e295b251863546f9b783e39212fa9af5b1e3c1e4b5f9640377f08b2283bb00"
+    },
+    {
+      "binary": true,
+      "bytes": 138596,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "src-tauri/icons/icon.png",
+      "sha256": "791f4816bb57d2e941265d6e1df923cdc322370581ffc100993ee0439e22f74f"
+    },
+    {
+      "binary": false,
+      "bytes": 80253,
+      "family": "code",
+      "language": "Rust",
+      "lines": 2011,
+      "path": "src-tauri/src/builds.rs",
+      "sha256": "b402acb46476579e03e2790e7a6dae39c32ae013fe7e5f07771c085ec35e197a"
+    },
+    {
+      "binary": false,
+      "bytes": 86855,
+      "family": "code",
+      "language": "Rust",
+      "lines": 2559,
+      "path": "src-tauri/src/commands.rs",
+      "sha256": "308d634ed9d78dd419f9d56f66b6c091a44c8e20f5fdc9df897f6d96ae126dba"
+    },
+    {
+      "binary": false,
+      "bytes": 31649,
+      "family": "code",
+      "language": "Rust",
+      "lines": 845,
+      "path": "src-tauri/src/devserver.rs",
+      "sha256": "0b94a4d2e14378ee542cb2ec005cc63585cf72eaf944b3e990e5685ed34b038e"
+    },
+    {
+      "binary": false,
+      "bytes": 21125,
+      "family": "code",
+      "language": "Rust",
+      "lines": 537,
+      "path": "src-tauri/src/explainer.rs",
+      "sha256": "37c61c5780282121fc74b989b8b3348b2841bf3a3e8003de34b48f8c46fb366f"
+    },
+    {
+      "binary": false,
+      "bytes": 10846,
+      "family": "code",
+      "language": "Rust",
+      "lines": 327,
+      "path": "src-tauri/src/haven.rs",
+      "sha256": "c7aecbaa0324d88ab137addcd9041fa98c889625e5abfa6d88dc496272e5edd6"
+    },
+    {
+      "binary": false,
+      "bytes": 10198,
+      "family": "code",
+      "language": "Rust",
+      "lines": 264,
+      "path": "src-tauri/src/history.rs",
+      "sha256": "8200a0e758b606a0b6273bc5de4a78f15a52f0311ba31ee9a44c077287e69950"
+    },
+    {
+      "binary": false,
+      "bytes": 8153,
+      "family": "code",
+      "language": "Rust",
+      "lines": 212,
+      "path": "src-tauri/src/lib.rs",
+      "sha256": "1610ffbe721cd946140d94471a7484fb0f8ec39735e5b14e5279c8d96ac365bc"
+    },
+    {
+      "binary": false,
+      "bytes": 183,
+      "family": "code",
+      "language": "Rust",
+      "lines": 6,
+      "path": "src-tauri/src/main.rs",
+      "sha256": "80d5d1c570d9a1881881182189286c094f7d26ed3f597143ee69747ec8f43724"
+    },
+    {
+      "binary": false,
+      "bytes": 14444,
+      "family": "code",
+      "language": "Rust",
+      "lines": 379,
+      "path": "src-tauri/src/meaning_candidates.rs",
+      "sha256": "c6fa443ef49d74d181d07c8bc41e24f97138328d8ca73b2c2b1d0c3db006a5db"
+    },
+    {
+      "binary": false,
+      "bytes": 70231,
+      "family": "code",
+      "language": "Rust",
+      "lines": 1576,
+      "path": "src-tauri/src/meaning_memory.rs",
+      "sha256": "af8c6b192ae791ce696ce90865a4c383a7f174315b2d537a6ba94a802646f884"
+    },
+    {
+      "binary": false,
+      "bytes": 13991,
+      "family": "code",
+      "language": "Rust",
+      "lines": 364,
+      "path": "src-tauri/src/memory_recall.rs",
+      "sha256": "e2eaada7a2b5239885798ed35755bbd09de5adae89ce09ae69b187d7e8ecdaf8"
+    },
+    {
+      "binary": false,
+      "bytes": 9218,
+      "family": "code",
+      "language": "Rust",
+      "lines": 250,
+      "path": "src-tauri/src/state.rs",
+      "sha256": "2cb488dba08fcc8234d65c862c0ad77227b0df27be12995af6988b3e52c8f543"
+    },
+    {
+      "binary": false,
+      "bytes": 38437,
+      "family": "code",
+      "language": "Rust",
+      "lines": 831,
+      "path": "src-tauri/src/wizard_joe.rs",
+      "sha256": "e81eded279ac60dfd56ea7e007eed5d9d59756d672397c168fc3fc6cb1bed041"
+    },
+    {
+      "binary": false,
+      "bytes": 6097,
+      "family": "code",
+      "language": "Rust",
+      "lines": 172,
+      "path": "src-tauri/src/word_shapes.rs",
+      "sha256": "bb0fa3e2e5963234931ff51dd8b0d2cd34347b981109db23e5e1c94d34de596d"
+    },
+    {
+      "binary": false,
+      "bytes": 1435,
+      "family": "config",
+      "language": "JSON",
+      "lines": 51,
+      "path": "src-tauri/tauri.conf.json",
+      "sha256": "74f5e864773f65e0fa59e00a62fc31d694814fa396a5440bb112a98c2ae8ce5e"
+    }
+  ],
+  "fingerprint_scope": "included regular-file bytes, relative names, exclusions, errors, and policy; not a Git commit",
+  "git_ref_verified": false,
+  "languages": [
+    {
+      "expert_eligible": true,
+      "family": "code",
+      "file_count": 70,
+      "lines": 30260,
+      "loc_band": "xl",
+      "name": "Rust",
+      "role": "product",
+      "sample_paths": [
+        "crates/grok_acp/src/client.rs",
+        "crates/grok_acp/src/error.rs",
+        "crates/grok_acp/src/lib.rs",
+        "crates/grok_acp/src/messages.rs",
+        "crates/grok_acp/src/process.rs"
+      ]
+    },
+    {
+      "expert_eligible": true,
+      "family": "code",
+      "file_count": 48,
+      "lines": 13295,
+      "loc_band": "xl",
+      "name": "JavaScript",
+      "role": "product",
+      "sample_paths": [
+        "frontend/app.js",
+        "frontend/builds.js",
+        "frontend/builds.test.mjs",
+        "frontend/collaboration.js",
+        "frontend/collaboration.test.mjs"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "prose",
+      "file_count": 42,
+      "lines": 3469,
+      "loc_band": "l",
+      "name": "Markdown",
+      "role": "support",
+      "sample_paths": [
+        "AGENTS.md",
+        "IMPLEMENTATION_LOG.md",
+        "LOCAL_PRIMARY_INTERFACE.md",
+        "QUICKSTART.md",
+        "README.PRISM-GT-INTEGRATION.md"
+      ]
+    },
+    {
+      "expert_eligible": true,
+      "family": "code",
+      "file_count": 22,
+      "lines": 5932,
+      "loc_band": "l",
+      "name": "Python",
+      "role": "product",
+      "sample_paths": [
+        "docs/cdiss/check_scipy_parity.py",
+        "docs/cdiss/generate_fixtures.py",
+        "docs/cdiss/history_benchmark.py",
+        "scripts/audit_recall_channels.py",
+        "scripts/audit_recall_experiment.py"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "config",
+      "file_count": 18,
+      "lines": 5724,
+      "loc_band": "l",
+      "name": "JSON",
+      "role": "support",
+      "sample_paths": [
+        "crates/grok_cdiss/tests/fixtures/joe-bank.json",
+        "crates/grok_cdiss/tests/fixtures/joe-conditional.json",
+        "crates/grok_cdiss/tests/fixtures/joe-context-pin.json",
+        "crates/grok_cdiss/tests/fixtures/joe-negative.json",
+        "crates/grok_cdiss/tests/fixtures/joe-passive.json"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "config",
+      "file_count": 17,
+      "lines": 407,
+      "loc_band": "m",
+      "name": "TOML",
+      "role": "support",
+      "sample_paths": [
+        "Cargo.toml",
+        "crates/grok_acp/Cargo.toml",
+        "crates/grok_cdiss/Cargo.toml",
+        "crates/grok_cli_wrapper/Cargo.toml",
+        "crates/grok_config/Cargo.toml"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "markup",
+      "file_count": 13,
+      "lines": 3140,
+      "loc_band": "l",
+      "name": "CSS",
+      "role": "support",
+      "sample_paths": [
+        "frontend/bombs.css",
+        "frontend/joe-companion.css",
+        "frontend/meaning-memory.css",
+        "frontend/observatory.css",
+        "frontend/spatial-faces.css"
+      ]
+    },
+    {
+      "expert_eligible": true,
+      "family": "infra",
+      "file_count": 2,
+      "lines": 83,
+      "loc_band": "s",
+      "name": "Shell",
+      "role": "product",
+      "sample_paths": [
+        "scripts/install.sh",
+        "scripts/run.sh"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "markup",
+      "file_count": 1,
+      "lines": 751,
+      "loc_band": "m",
+      "name": "HTML",
+      "role": "support",
+      "sample_paths": [
+        "frontend/index.html"
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "path": ".env.example",
+      "reason": "credential_like_name"
+    },
+    {
+      "path": ".git",
+      "reason": "metadata_vendor_or_generated_directory"
+    },
+    {
+      "path": "Cargo.lock",
+      "reason": "generated_or_lockfile"
+    },
+    {
+      "path": "frontend/vendor",
+      "reason": "metadata_vendor_or_generated_directory"
+    }
+  ],
+  "policy": {
+    "classification": "filename/extension/shebang heuristic; expert eligibility requires domain review",
+    "credential_name_filter_is_secret_scanner": false,
+    "excluded_directories": [
+      ".aws",
+      ".azure",
+      ".cache",
+      ".git",
+      ".gnupg",
+      ".gradle",
+      ".idea",
+      ".kube",
+      ".next",
+      ".nuxt",
+      ".pnpm-store",
+      ".secrets",
+      ".ssh",
+      ".tox",
+      ".turbo",
+      ".venv",
+      ".vscode",
+      ".yarn",
+      "Carthage",
+      "Pods",
+      "__pycache__",
+      "bower_components",
+      "build",
+      "coverage",
+      "dist",
+      "generated",
+      "node_modules",
+      "out",
+      "secrets",
+      "target",
+      "third_party",
+      "vendor",
+      "venv"
+    ],
+    "gitignore_evaluated": false,
+    "links_followed": false,
+    "max_entries": 50000,
+    "max_file_bytes": 4194304,
+    "max_total_bytes": 134217728
+  },
+  "schema_version": "1.1.0",
+  "scope": ".",
+  "snapshot_fingerprint_sha256": "eff8deb2a07a8a3884eb386ca49526ea782c9f49159bfd4d934fa7ee8c334825",
+  "source_kind": "bounded-local-snapshot"
+}
